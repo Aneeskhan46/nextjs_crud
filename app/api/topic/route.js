@@ -19,9 +19,9 @@ export async function POST(req) {
 
 // read and show the data
 export async function GET() {
-    await connectDB();
+  await connectDB();
 
-    const showtopic = await Topic.find() ///getting all data
+  const showtopic = await Topic.find() ///getting all data
 
-    return NextResponse.json(showtopic)  // returning the data
+  return NextResponse.json(showtopic)  // returning the data
 }

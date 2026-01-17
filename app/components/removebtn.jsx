@@ -1,8 +1,8 @@
 "use client"; // because this button uses events
 
 // from .envfile
-if(process.env.NODE_ENV!="production"){
-    require('dotenv').config()
+if (process.env.NODE_ENV != "production") {
+  require('dotenv').config()
 }
 
 import React from 'react'

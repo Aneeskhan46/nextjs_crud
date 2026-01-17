@@ -33,7 +33,7 @@ export async function DELETE(request, { params }) {
 }
 
 
-// GET a topic by ID
+// GET a topic by ID //edit
 export async function GET(req, { params }) {
   try {
     await connectDB();
@@ -52,7 +52,7 @@ export async function GET(req, { params }) {
   }
 }
 
-// UPDATE a topic by ID
+// UPDATE a topic by ID //edit
 export async function PUT(request, { params }) {
   try {
     await connectDB();

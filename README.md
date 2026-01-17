@@ -77,3 +77,8 @@ In an API route (/api/test)
 8. in the edit route we need to make two api
    i) for fetching the data and stroing the value in the form
    ii) updating the data
+
+
+9. deploying use need to replace 
+const res = await fetch(`${process.env.NEXT_PUBLIC_BASE_URL}/api/topic`, {
+    and write in .env file 

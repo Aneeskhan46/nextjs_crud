@@ -5,13 +5,13 @@ import { useParams, useRouter } from "next/navigation";
 import React from 'react'
 
 // from .envfile
-if(process.env.NODE_ENV!="production"){
-    require('dotenv').config()
+if (process.env.NODE_ENV != "production") {
+  require('dotenv').config()
 }
 
 const Edittopic = () => {
 
- const { id } = useParams(); // Get topic ID from URL
+  const { id } = useParams(); // Get topic ID from URL
   const router = useRouter();
 
   const [title, setTitle] = useState("");
@@ -47,17 +47,17 @@ const Edittopic = () => {
 
   return (
     <div className='bg-amber-200 mt-5 '>
-     <h2 className='font-bold text-5xl'>Edittopic</h2>
-     <form className='flex flex-col p-4 gap-y-4 ' onSubmit={ handleSubmit}>
-        <input className='bg-white' type='text' placeholder='Topic title'  value={title}
-          onChange={(e) => setTitle(e.target.value)}/>
+      <h2 className='font-bold text-5xl'>Edittopic</h2>
+      <form className='flex flex-col p-4 gap-y-4 ' onSubmit={handleSubmit}>
+        <input className='bg-white' type='text' placeholder='Topic title' value={title}
+          onChange={(e) => setTitle(e.target.value)} />
 
-         <input className='bg-white' type='text' placeholder='Topic description' value={description}
+        <input className='bg-white' type='text' placeholder='Topic description' value={description}
           onChange={(e) => setDescription(e.target.value)}
-         />
+        />
 
-         <button className='bg-green-300 text-shadow-white' type='submit'>update</button>
-     </form>
+        <button className='bg-green-300 text-shadow-white' type='submit'>update</button>
+      </form>
 
     </div>
   )
